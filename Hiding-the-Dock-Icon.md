@@ -1,4 +1,5 @@
 To hide the dock icon of an app, we need to edit the app's Info.plist file:
+![](https://github.com/knowlonix/swift-tidbits/blob/master/hide_dock_icon.png?raw=true)
 
 
 The generated Info.plist should have the following added line:
